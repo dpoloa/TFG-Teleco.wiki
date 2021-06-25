@@ -1,6 +1,6 @@
 #### Versión 00.01.00
 
-¡Aquí está la primera versión funcional de MiniGUI! Ya es posible crear tu propia red y guardar ciertos campos básicos 
+**¡Aquí está la primera versión funcional de MiniGUI!** Ya es posible crear tu propia red y guardar ciertos campos básicos 
 gracias a Mininet, código de libre acceso que permite crear redes de ordenadores a través de hosts y switches haciendo 
 uso de las tecnologías OpenFlow y OpenVSwitch (ver http://mininet.org/ para más información, 
 https://github.com/mininet/mininet para ver el código base, actualizado cada poco tiempo).
