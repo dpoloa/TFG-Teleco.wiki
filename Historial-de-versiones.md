@@ -1,5 +1,3 @@
-## Historial de versiones
-
 #### Versión 00.01.00
 
 ¡Aquí está la primera versión funcional de MiniGUI! Ya es posible crear tu propia red y guardar ciertos campos básicos 
