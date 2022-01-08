@@ -1,4 +1,4 @@
-# ¡Bienvenido a la wiki de MiniGUI (nombre provisional)!
+# ¡Bienvenido a la wiki de MiniGUI!
 
 En esta wiki vas a encontrar toda la información necesaria sobre el avance de este proyecto, que además forma parte de mi Trabajo de Fin de Grado por Ingeniería en Tecnologías de la Telecomunicación de la Universidad Rey Juan Carlos (URJC).
 
